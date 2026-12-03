@@ -170,7 +170,7 @@
           data-testid="lang-progress"
           x="148.01"
           y="0"
-          width="78.64"
+          width="78.63"
           height="8"
           fill="#b07219"
         />
@@ -250,7 +250,7 @@
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">C# 59.20%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">C# 59.21%</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
